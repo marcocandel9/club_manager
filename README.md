@@ -2,10 +2,7 @@
 
 **ClubManager** è un software in Java per la gestione di un'associazione culturale, con funzionalità di iscrizione membri, gestione dei libri e noleggio. Il sistema utilizza un'architettura client-server con connessione a un database MongoDB. Il progetto è stato realizzato a scopi didattici, durante gli studi al corso di Laurea triennale in Ingegneria Elettronica e Informatica dell'Università di Messina.
 
-## Autore
 
-Marco Candela  
-Matricola: 515472
 
 ## Indice
 
